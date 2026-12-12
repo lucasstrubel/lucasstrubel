@@ -1,22 +1,21 @@
 # Lucas Strubel
 
-**Between business and IT: understanding processes, analyzing data, shaping systems.**
+**Business informatics student building software from the requirements up.**
 
 [Portfolio](https://lucasstrubel.me) · [LinkedIn](https://linkedin.com/in/lucasstrubel) · [Email](mailto:lucas.strubel.business@gmail.com)
 
-I study "Unternehmens- und Wirtschaftsinformatik" (Business Information Systems) at TH Mannheim, building on Business Administration at the University of Mannheim and a semester abroad at Cardiff University. I'm interested in how companies bring processes, data and systems together: where a workflow gets stuck, which rule actually applies, which number supports a decision, and how an ERP system maps it all.
+I'm studying business informatics at TH Mannheim, with a background in business administration. I like building software that starts with the right questions: who uses it, which rules apply, and what has to work on day one. My projects so far cover the whole path, from user research and requirements to a shipped release.
 
-> **Open to internships and working student positions** in business & process analysis, data analysis and software engineering.
+> **Open to internships and working student positions** in software engineering, business & process analysis and data analysis.
 
 ## Focus areas
 
-| | What I bring | Where it comes from |
-|---|---|---|
-| **Process analysis** | Capturing workflows, modeling them in BPMN 2.0, formalizing decision rules with DMN (Signavio), identifying weaknesses and improvements | "Wirtschaftsinformatik 1" and "Wirtschaftsinformatik 2" (process modeling, analysis and optimization) |
-| **Business analysis** | Stakeholder analysis, interviews, personas and Value Proposition Canvas; requirements and functional specifications with traceability down to the test case | Projects [StudiCompass](https://github.com/lucasstrubel/studicompass) and [Faktura](https://github.com/lucasstrubel/faktura) |
-| **Data & controlling** | Relational data models and SQL, KPIs, cost accounting, analyses in Excel, Power BI (basics) | "Datenmanagement", "BWL 3" (accounting, controlling), Excel automation of financial analyses at Cardiff |
-| **ERP & SAP** | Integrated system landscapes of ERP, CRM and BI; case study on materials management in SAP S/4HANA with Fiori | "Wirtschaftsinformatik 3", "BWL 1–3" (procurement and warehousing, sales, accounting) |
-| **Software & AI** | Owning requirements through to acceptance, architecture and testing; AI-assisted implementation with Claude Code and Codex | "Software Engineering 1" and "Software Engineering 2", Anthropic courses on Claude Code and the Claude API |
+| | What I bring |
+|---|---|
+| **Software engineering** | Requirements through to release: architecture, testing, documentation; AI-assisted implementation with Claude Code and Codex |
+| **Requirements & business analysis** | Stakeholder interviews, personas, requirements and functional specifications with traceability down to the test case |
+| **Process modeling** | BPMN 2.0 and DMN in Signavio |
+| **Data** | Relational data modeling and SQL |
 
 ## Projects
 
@@ -53,8 +52,6 @@ Shows students what withdrawing from an exam means for the rest of their studies
 </tr>
 </table>
 
-**Also:** [lucasstrubel.me](https://lucasstrubel.me), bilingual and with its own [case study](https://lucasstrubel.me/projects/portfolio.html) · my own application built on the Claude API (Python, in progress)
-
 ## How I work
 
 - **Understand first, then build.** In StudiCompass, user research set the priorities, not the wish list.
@@ -62,12 +59,8 @@ Shows students what withdrawing from an exam means for the rest of their studies
 - **Document decisions.** Specs, architecture decisions and case studies capture the why, including what was left out on purpose.
 - **AI as a tool, responsibility stays with me.** My code is AI-assisted and I'm open about it; requirements, architecture and acceptance are mine.
 
-**Tech stack:** Java · Spring Boot · TypeScript · React · Python · SQL · Git · GitHub Actions · Claude API
+## Tech stack
 
-## Background
-
-- **since 2025:** B.Sc. "Unternehmens- und Wirtschaftsinformatik" (Business Information Systems), TH Mannheim, 3rd semester; GPA 1.6 (German scale, 1.0 = best), expected graduation 2028
-- **2021–2024:** Business Administration, University of Mannheim, including Strategic Management, Financial Accounting, Foundations of Information Systems; Cardiff semester credited with 1.3
-- **2016–2025:** self-employed fitness and competition coach: supported clients, planned training based on performance data, structured feedback reporting
-
-Outside of my studies: German champion and junior world champion in powerlifting (2017). What I take from it: progress is measured, not felt.
+**Languages:** Java · Python · TypeScript · JavaScript · SQL · HTML · CSS · PHP<br>
+**Frameworks & data:** Spring Boot · JavaFX · React · Tailwind CSS · SQLite<br>
+**Tools:** Git · GitHub · VS Code · Claude Code · Codex · Signavio
