@@ -1,82 +1,73 @@
 # Lucas Strubel
 
-**Zwischen Fachbereich und IT: Prozesse verstehen, Daten auswerten, Systeme gestalten.**
+**Between business and IT: understanding processes, analyzing data, shaping systems.**
 
-[Portfolio](https://lucasstrubel.me) · [LinkedIn](https://linkedin.com/in/lucasstrubel) · [Lebenslauf (PDF)](https://lucasstrubel.me/assets/Lebenslauf_Lucas_Strubel.pdf) · [E-Mail](mailto:lucas.strubel.business@gmail.com)
+[Portfolio](https://lucasstrubel.me) · [LinkedIn](https://linkedin.com/in/lucasstrubel) · [Email](mailto:lucas.strubel.business@gmail.com)
 
-Ich studiere Unternehmens- und Wirtschaftsinformatik an der TH Mannheim, mit betriebswirtschaftlichem Fundament aus dem BWL-Studium an der Universität Mannheim und einem Auslandssemester an der Cardiff University. Mich interessiert, wie Unternehmen Prozesse, Daten und Systeme zusammenbringen: wo ein Ablauf hakt, welche Regel wirklich gilt, welche Zahl eine Entscheidung trägt und wie ein ERP-System das alles abbildet.
+I study "Unternehmens- und Wirtschaftsinformatik" (Business Information Systems) at TH Mannheim, building on Business Administration at the University of Mannheim and a semester abroad at Cardiff University. I'm interested in how companies bring processes, data and systems together: where a workflow gets stuck, which rule actually applies, which number supports a decision, and how an ERP system maps it all.
 
-> **Offen für Praktika und Werkstudentenstellen** in Business- & Prozessanalyse, Datenanalyse und Software Engineering.
+> **Open to internships and working student positions** in business & process analysis, data analysis and software engineering.
 
-## Schwerpunkte
+## Focus areas
 
-| | Was ich mitbringe | Wo es herkommt |
+| | What I bring | Where it comes from |
 |---|---|---|
-| **Prozessanalyse** | Abläufe aufnehmen, in BPMN 2.0 modellieren, Entscheidungsregeln mit DMN formalisieren (Signavio), Schwachstellen und Optimierungen ableiten | Wirtschaftsinformatik 1 und 2 (Modellierung, Analyse und Optimierung von Geschäftsprozessen) |
-| **Business Analysis** | Stakeholder-Analyse, Interviews, Persona und Value Proposition Canvas; Lastenheft, Pflichtenheft und Traceability bis zum Testfall | Projekte [StudiCompass](https://github.com/lucasstrubel/studicompass) und [Faktura](https://github.com/lucasstrubel/faktura) |
-| **Daten & Controlling** | relationale Datenmodelle und SQL, Kennzahlen, Kostenrechnung, Auswertungen in Excel, Power BI (Grundlagen) | Datenmanagement, BWL 3 (Rechnungswesen, Controlling), Excel-Automatisierung finanzwirtschaftlicher Analysen in Cardiff |
-| **ERP & SAP** | integrierte Systemlandschaften aus ERP, CRM und BI; Fallstudie zur Materialwirtschaft in SAP S/4HANA mit Fiori | Wirtschaftsinformatik 3, BWL 1–3 (Beschaffung und Lager, Vertrieb, Rechnungswesen) |
-| **Software & KI** | Anforderungen bis zur Abnahme verantworten, Architektur und Tests; Umsetzung KI-gestützt mit Claude Code und Codex | Software Engineering 1 und 2, Anthropic-Weiterbildungen zu Claude Code und zur Claude API |
+| **Process analysis** | Capturing workflows, modeling them in BPMN 2.0, formalizing decision rules with DMN (Signavio), identifying weaknesses and improvements | "Wirtschaftsinformatik 1" and "Wirtschaftsinformatik 2" (process modeling, analysis and optimization) |
+| **Business analysis** | Stakeholder analysis, interviews, personas and Value Proposition Canvas; requirements and functional specifications with traceability down to the test case | Projects [StudiCompass](https://github.com/lucasstrubel/studicompass) and [Faktura](https://github.com/lucasstrubel/faktura) |
+| **Data & controlling** | Relational data models and SQL, KPIs, cost accounting, analyses in Excel, Power BI (basics) | "Datenmanagement", "BWL 3" (accounting, controlling), Excel automation of financial analyses at Cardiff |
+| **ERP & SAP** | Integrated system landscapes of ERP, CRM and BI; case study on materials management in SAP S/4HANA with Fiori | "Wirtschaftsinformatik 3", "BWL 1–3" (procurement and warehousing, sales, accounting) |
+| **Software & AI** | Owning requirements through to acceptance, architecture and testing; AI-assisted implementation with Claude Code and Codex | "Software Engineering 1" and "Software Engineering 2", Anthropic courses on Claude Code and the Claude API |
 
-## Projekte
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/lucasstrubel/faktura"><img src="https://github.com/lucasstrubel/faktura/raw/main/dokumentation/bilder/uebersicht-hell.png" alt="Faktura, Übersicht: offene und überfällige Beträge sowie der Jahresumsatz auf einen Blick" width="100%"></a>
+<a href="https://github.com/lucasstrubel/faktura"><img src="https://github.com/lucasstrubel/faktura/raw/main/dokumentation/bilder/uebersicht-hell.png" alt="Faktura overview: open and overdue amounts and annual revenue at a glance" width="100%"></a>
 
-**[Faktura](https://github.com/lucasstrubel/faktura): Fakturierung für Kleinstunternehmen**
+**[Faktura](https://github.com/lucasstrubel/faktura): invoicing for micro-businesses**
 
-Order-to-Cash im Kleinen: Angebot → Auftragsbestätigung → Lieferschein → Rechnung → Zahlungseingang, mit E-Rechnung nach EN 16931.
+Order-to-cash on a small scale: quote → order confirmation → delivery note → invoice → payment received, with e-invoicing according to EN 16931.
 
-- Im Teamprojekt (12 Studierende, V-Modell) verantwortlich für das Repository und sämtliche Projektdokumente: Lastenheft, Pflichtenheft, Testplan, Abnahme
-- Rechnungsregeln wie Pflichtangaben nach § 14 UStG, lückenlose Nummern und Storno statt Löschen als Anforderungen spezifiziert und bis zum Testfall nachverfolgt
-- Danach allein zur auslieferbaren Version 3.1 weiterentwickelt
+- In a team project (12 students, V-Model), responsible for the repository and all project documents: requirements specification, functional specification, test plan, acceptance
+- Specified invoicing rules such as mandatory information under German VAT law (§ 14 UStG), gapless numbering and cancellation instead of deletion as requirements, traced down to the test case
+- Afterwards developed it on my own into the shippable version 3.1
 
-[Fallstudie](https://github.com/lucasstrubel/faktura/blob/main/dokumentation/projekt/Fallstudie.md) · [Release 3.1.0](https://github.com/lucasstrubel/faktura/releases/tag/v3.1.0)
+[Case study](https://github.com/lucasstrubel/faktura/blob/main/dokumentation/projekt/Fallstudie.md) · [Release 3.1.0](https://github.com/lucasstrubel/faktura/releases/tag/v3.1.0)
 
 </td>
 <td width="50%" valign="top">
-<a href="https://studicompass-six.vercel.app"><img src="https://github.com/lucasstrubel/studicompass/raw/main/docs/img/folgen-check.jpg" alt="StudiCompass, Folgen-Check: Antreten und Abmelden im direkten Vergleich, jede Folge mit ihrer Regel und Quelle" width="100%"></a>
+<a href="https://studicompass-six.vercel.app"><img src="https://github.com/lucasstrubel/studicompass/raw/main/docs/img/folgen-check.jpg" alt="StudiCompass consequence check: taking an exam vs. withdrawing side by side, each consequence with its rule and source" width="100%"></a>
 
-**[StudiCompass](https://github.com/lucasstrubel/studicompass): Entscheidungshilfe fürs Studium**
+**[StudiCompass](https://github.com/lucasstrubel/studicompass): decision support for students**
 
-Zeigt Studierenden, was eine Prüfungsabmeldung für den weiteren Studienverlauf bedeutet, bevor sie sich entscheiden.
+Shows students what withdrawing from an exam means for the rest of their studies, before they decide.
 
-- Im Team: Stakeholder-Analyse, fünf Interviews, Umfrage, Persona und Value Proposition Canvas. Befund: Es fehlen nicht die Fristen, sondern der Überblick über die Folgen von Sonderregeln
-- Regeln der Prüfungsordnung formalisiert, jede Folge mit Paragraf belegt
-- Entwicklung geleitet, Moodle als echte Schnittstelle angebunden
+- As a team: stakeholder analysis, five interviews, a survey, persona and Value Proposition Canvas. Finding: students aren't missing the deadlines, they're missing an overview of what special rules lead to
+- Formalized the rules of the examination regulations, backing every consequence with its section
+- Led development and connected Moodle as a real interface
 
-[Live-Demo](https://studicompass-six.vercel.app) · [Wie es entstanden ist](https://github.com/lucasstrubel/studicompass/blob/main/docs/PROZESS.md)
+[Live demo](https://studicompass-six.vercel.app) · [How it came about](https://github.com/lucasstrubel/studicompass/blob/main/docs/PROZESS.md)
 
 </td>
 </tr>
 </table>
 
-**Außerdem:** [lucasstrubel.me](https://lucasstrubel.me), zweisprachig und mit eigener [Fallstudie](https://lucasstrubel.me/projects/portfolio.html) · eine eigene Anwendung auf der Claude API (Python, in Arbeit)
+**Also:** [lucasstrubel.me](https://lucasstrubel.me), bilingual and with its own [case study](https://lucasstrubel.me/projects/portfolio.html) · my own application built on the Claude API (Python, in progress)
 
-## Wie ich arbeite
+## How I work
 
-- **Erst verstehen, dann bauen.** Problem, Stakeholder und Regeln kläre ich vor der Lösung. In StudiCompass hat die Nutzerforschung die Prioritäten gesetzt, nicht die Wunschliste.
-- **Regeln eindeutig machen.** Was immer gelten muss, wird zur prüfbaren Anforderung: mit Quelle, Testfall und Nachweis.
-- **Entscheidungen dokumentieren.** Lastenheft, Architekturentscheidungen, Traceability-Matrix und Fallstudien halten das Warum fest, auch das, was bewusst nicht umgesetzt wurde.
-- **KI als Werkzeug, Verantwortung bei mir.** Code entsteht bei mir KI-gestützt, und das lege ich offen. Anforderungen, Architektur und Abnahme liegen bei mir.
+- **Understand first, then build.** In StudiCompass, user research set the priorities, not the wish list.
+- **Make rules unambiguous.** Whatever must always hold becomes a testable requirement with a source and a test case.
+- **Document decisions.** Specs, architecture decisions and case studies capture the why, including what was left out on purpose.
+- **AI as a tool, responsibility stays with me.** My code is AI-assisted and I'm open about it; requirements, architecture and acceptance are mine.
 
-## Werkzeugkasten
+**Tech stack:** Java · Spring Boot · TypeScript · React · Python · SQL · Git · GitHub Actions · Claude API
 
-**Prozesse & Analyse:** BPMN 2.0 · DMN · Signavio · Anforderungsanalyse · User Research · V-Modell und agile Vorgehensmodelle<br>
-**Daten:** SQL · relationale Datenmodellierung · Excel · Power BI (Grundlagen) · Python<br>
-**ERP:** SAP S/4HANA · SAP Fiori · Materialwirtschaft (MM)<br>
-**Software & KI:** Java · Spring Boot · TypeScript · React · Git · GitHub Actions · Claude Code · Codex · Claude API
+## Background
 
-## Werdegang
+- **since 2025:** B.Sc. "Unternehmens- und Wirtschaftsinformatik" (Business Information Systems), TH Mannheim, 3rd semester; GPA 1.6 (German scale, 1.0 = best), expected graduation 2028
+- **2021–2024:** Business Administration, University of Mannheim, including Strategic Management, Financial Accounting, Foundations of Information Systems; Cardiff semester credited with 1.3
+- **2016–2025:** self-employed fitness and competition coach: supported clients, planned training based on performance data, structured feedback reporting
 
-- **seit 2025:** B.Sc. Unternehmens- und Wirtschaftsinformatik, TH Mannheim, 3. Semester (Ø 1,6 im Grundstudium, Abschluss voraussichtlich 2028)
-- **2021–2024:** BWL-Studium, Universität Mannheim, u. a. Strategic Management, Financial Accounting, Foundations of Information Systems; Auslandssemester an der Cardiff University (angerechnet mit Ø 1,3)
-- **2016–2025:** selbstständiger Fitness- und Wettkampfcoach: Kundinnen und Kunden betreut, Planung auf Basis von Leistungsdaten, strukturiertes Feedback-Reporting
-
-Abseits des Studiums: Deutscher Meister und Junioren-Weltmeister im Kraftdreikampf (2017). Was ich daraus mitnehme: Fortschritt wird gemessen, nicht gefühlt.
-
----
-
-Am schnellsten erreichst du mich per [E-Mail](mailto:lucas.strubel.business@gmail.com) oder über [LinkedIn](https://linkedin.com/in/lucasstrubel).
+Outside of my studies: German champion and junior world champion in powerlifting (2017). What I take from it: progress is measured, not felt.
