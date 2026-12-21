@@ -42,25 +42,3 @@ Shows students what withdrawing from an exam means for the rest of their studies
 </td>
 </tr>
 </table>
-
-## How I work
-
-- **Understand first, then build.** In StudiCompass, user research set the priorities, not the wish list.
-- **Make rules unambiguous.** Whatever must always hold becomes a testable requirement with a source and a test case.
-- **Document decisions.** Specs, architecture decisions and case studies capture the why, including what was left out on purpose.
-- **AI as a tool, responsibility stays with me.** My code is AI-assisted and I'm open about it; requirements, architecture and acceptance are mine.
-
-## Focus areas
-
-| | What I bring |
-|---|---|
-| **Software engineering** | Requirements through to release: architecture, testing, documentation; AI-assisted implementation with Claude Code and Codex |
-| **Requirements & business analysis** | Stakeholder interviews, personas, requirements and functional specifications with traceability down to the test case |
-| **Process modeling** | BPMN 2.0 and DMN in Signavio |
-| **Data** | Relational data modeling and SQL |
-
-## Tech stack
-
-**Languages:** Java · Python · TypeScript · JavaScript · SQL · HTML · CSS · PHP<br>
-**Frameworks & data:** Spring Boot · JavaFX · React · Tailwind CSS · SQLite<br>
-**Tools:** Git · GitHub · VS Code · Claude Code · Codex · Signavio
