@@ -21,10 +21,10 @@ Order-to-cash on a small scale: quote → order confirmation → delivery note �
 
 - In a team project (12 students, V-Model), responsible for the repository and all project documents: requirements specification, functional specification, test plan, acceptance
 - Specified invoicing rules such as mandatory information under German VAT law (§ 14 UStG), gapless numbering and cancellation instead of deletion as requirements, traced down to the test case
-- Afterwards developed it on my own into a shippable application, completed with version 3.2.0 in December 2026
+- Afterwards developed it on my own into a shippable application, currently at version 3.3.0
 - AI was a partner throughout, from specification drafts to code and reviews; which rules apply and what counts as done was my decision
 
-[Case study](https://github.com/lucasstrubel/faktura/blob/main/dokumentation/projekt/Fallstudie.md) · [Release 3.2.0](https://github.com/lucasstrubel/faktura/releases/tag/v3.2.0)
+[Case study](https://github.com/lucasstrubel/faktura/blob/main/dokumentation/projekt/Fallstudie.md) · [Latest release](https://github.com/lucasstrubel/faktura/releases/latest)
 
 </td>
 <td width="50%" valign="top">
