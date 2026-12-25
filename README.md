@@ -28,7 +28,7 @@ Order-to-cash on a small scale: quote → order confirmation → delivery note �
 
 </td>
 <td width="50%" valign="top">
-<a href="https://studicompass-six.vercel.app"><img src="https://github.com/lucasstrubel/studicompass/raw/main/docs/img/folgen-check.jpg" alt="StudiCompass consequence check: taking an exam vs. withdrawing side by side, each consequence with its rule and source" width="100%"></a>
+<a href="https://studicompass-six.vercel.app"><img src="https://github.com/lucasstrubel/lucasstrubel.github.io/raw/main/assets/studicompass/card-overview.webp" alt="StudiCompass overview: study progress of 45 out of 210 ECTS and the ECTS course line up to graduation" width="100%"></a>
 
 **[StudiCompass](https://github.com/lucasstrubel/studicompass): decision support for students**
 
