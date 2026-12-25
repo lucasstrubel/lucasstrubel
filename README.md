@@ -36,7 +36,8 @@ Shows students what withdrawing from an exam means for the rest of their studies
 
 - As a team: stakeholder analysis, five interviews, a survey, persona and Value Proposition Canvas. Finding: students aren't missing the deadlines, they're missing an overview of what special rules lead to
 - Formalized the rules of the examination regulations, backing every consequence with its section
-- Led development and connected Moodle as a real interface
+- Designed and built the prototype on my own, with Claude Code writing most of the code; the university systems are simulated
+- Documented the architecture, tests and security, including why I decided against a real Moodle connection
 
 [Live demo](https://studicompass-six.vercel.app) · [How it came about](https://github.com/lucasstrubel/studicompass/blob/main/docs/PROZESS.md)
 
